@@ -1,0 +1,8 @@
+Beyond the Linear Probe: Three Dimensions of Foundation Model Transfer for Multi-Label 3D Computed Tomography
+Copyright 2025-2026 AI for Oncology Research Group, Netherlands Cancer Institute. All Rights Reserved.
+
+The ctfm/ package is a reduced copy of the AI for Oncology foundation-model framework, licensed
+under the Apache License, Version 2.0. Only the modules used by the experiments of the paper are included; the
+shared adapter modules (attentive probe, LoRA, probe-checkpoint loading) are in ctfm/models/networks/adapters/.
+The Jolia classification model (ctfm/models/networks/jolia/) builds on the wrapper in
+ctfm/models/networks/pillar0/, which serves the encoders of the Atlas family to which Jolia belongs.

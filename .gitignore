@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+experiments/paths.env
+# generated configs (python experiments/*/generate.py)
+experiments/classification/*/
+!experiments/classification/splits/
+experiments/segmentation/*/
+!experiments/segmentation/manifests/
+# outputs of analysis/paper_numbers.py in the tutorials
+results/
